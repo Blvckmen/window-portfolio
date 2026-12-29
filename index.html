@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- Window Seat portfolio template. Copyright (c) 2026 Daniel Obeng, danielobeng.dev. MIT licence. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- Change these four lines. Search engines and shared links read them, and they can't read content.js. -->
+<title>Noor Halvorsen, photographer</title>
+<meta name="description" content="Noor Halvorsen photographs places you mostly see from a train.">
+<meta property="og:title" content="Noor Halvorsen, photographer">
+<meta property="og:description" content="Take the window seat. The photographs go past outside.">
+
+<!-- For a picture on shared links, put your site's full address here and remove the arrows around the line. -->
+<!-- <meta property="og:image" content="https://yoursite.com/images/preview.jpg"> -->
+
+<meta name="theme-color" content="#1A0F0A">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#all">Skip the journey</a>
+<header id="top"><a id="home" href="#top"></a><nav aria-label="Main"><a href="#all">All the photos</a><a href="#about">About</a></nav></header>
+<main>
+<section id="journey" aria-label="The journey"><div id="view"><canvas id="carriage" aria-hidden="true"></canvas><div id="ticket"></div><nav id="line" aria-label="Stops"></nav></div></section>
+<section id="all"></section>
+</main>
+<footer id="foot"></footer>
+<dialog id="big"><button class="shut" aria-label="Close"></button><img alt=""><p></p></dialog>
+<p id="says" class="unseen" role="status"></p>
+<noscript><p class="help">This page needs JavaScript. Turn it on in your browser's settings, then reload the page.</p></noscript>
+
+<script src="content.js"></script>
+<script src="carriage.js"></script>
+<script src="journey.js"></script>
+</body>
+</html>
