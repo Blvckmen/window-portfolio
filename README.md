@@ -1,5 +1,7 @@
 # Window Seat: a 3D portfolio for travel and documentary photographers
 
+**[Try it live](https://blvckmen.github.io/window-portfolio/)**, on a phone or a computer.
+
 A free portfolio website set in an old railway carriage. Your photographs go past outside the window as people scroll. Each series is a stop, with its own station sign, and the day outside runs from dawn to dark.
 
 ![A wood-panelled train carriage with a red canoe on a mountain lake outside the window](images/preview.jpg)
