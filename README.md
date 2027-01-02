@@ -26,8 +26,20 @@ Noor Halvorsen, the photographer in the example, is made up. The photographs are
 1. Click **Use this template** on GitHub, or download the ZIP.
 2. Put your photos in the `photos` folder. About 1,800 pixels wide is plenty.
 3. Open `content.js` in any text editor and change the words. It has notes beside each part.
-4. Change the four marked lines at the top of `index.html`. Search engines and shared links read those.
+4. Change the marked lines at the top of `index.html`. Search engines and shared links read those. One of them is the picture people see when your link is shared: put your own address there, and your own picture in `images/preview.jpg`.
 5. Delete the example photos and `PHOTOS.md`.
+
+**If something's wrong,** a yellow box tells you what: a picture that can't be found, a misspelt word, or a name left over from the example. Only you see it, on your own computer. With Node installed, `node check.js` gives the same list.
+
+### Or let an AI assistant do it
+
+Open the project in any AI assistant that can edit files, and paste this. It has its own guide in `AGENTS.md`.
+
+```
+Read AGENTS.md in this project, then help me make this portfolio mine.
+Ask me for what you need, a few questions at a time. Use only what I tell you: don't invent clients, numbers, quotes or awards.
+When you've finished, run the checker and tell me what's still sample text.
+```
 
 ## Add a stop
 
@@ -71,6 +83,8 @@ The carriage was modelled in 3D and pictured once for each light in it: three pa
 | File | What it does |
 | --- | --- |
 | `content.js` | Your words, stops and photos |
+| `check.js` | Finds mistakes in `content.js` while you're editing |
+| `AGENTS.md` | A guide for AI assistants |
 | `photos/` | Your photos |
 | `carriage/` | The room, one picture for each light |
 | `carriage.js` | Mixes the light and moves the view outside |
